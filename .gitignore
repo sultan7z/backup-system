@@ -1,0 +1,6 @@
+backups/
+restored/
+*.log
+*.tar.gz
+*.gpg
+.DS_Store
